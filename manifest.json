@@ -1,0 +1,18 @@
+{
+  "name": "Ahtsham Khalid - Cybersecurity Portfolio",
+  "short_name": "AK Portfolio",
+  "description": "Professional portfolio showcasing expertise in Cybersecurity, SOC Operations, and AI/ML Engineering",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e27",
+  "theme_color": "#0066cc",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/profile-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
