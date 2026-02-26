@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ahtsham Khalid — Cybersecurity Analyst & AI/ML Engineer. SOC operations, threat detection, and intelligent security automation.">
+    <meta name="keywords" content="Cybersecurity, SOC Analyst, ML Engineer, Threat Detection, Security Automation, SIEM, EDR, AI">
+    <meta name="author" content="Ahtsham Khalid">
+    <meta property="og:title" content="Ahtsham Khalid — Security × Intelligence">
+    <meta property="og:description" content="Where cybersecurity meets artificial intelligence. SOC Analyst & ML Engineer portfolio.">
+    <meta property="og:type" content="website">
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org","@type":"Person","name":"Ahtsham Khalid",
+      "jobTitle":"Cybersecurity Analyst & AI/ML Engineer",
+      "email":"ahtsham.khalid.027@gmail.com",
+      "sameAs":["https://www.linkedin.com/in/ahtsham-khalid-377376268/","https://github.com/ahtshamkhalid"]
+    }
+    </script>
+    <title>Ahtsham Khalid — Security × Intelligence</title>
+    <link rel="manifest" href="manifest.json">
+    <script>
+      // Unregister any old service workers that cause timeout issues
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(regs) {
+          for (var r of regs) r.unregister();
+        });
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Noise/Grain Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Canvas Background -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav__inner">
+            <a href="#home" class="nav__logo" data-magnetic>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <rect x="2" y="2" width="36" height="36" rx="8" stroke="currentColor" stroke-width="2"/>
+                    <text x="10" y="28" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="currentColor">AK</text>
+                </svg>
+            </a>
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#home" class="nav__link active" data-magnetic><span data-text="Home">Home</span></a></li>
+                <li><a href="#about" class="nav__link" data-magnetic><span data-text="About">About</span></a></li>
+                <li><a href="#skills" class="nav__link" data-magnetic><span data-text="Arsenal">Arsenal</span></a></li>
+                <li><a href="#experience" class="nav__link" data-magnetic><span data-text="Journey">Journey</span></a></li>
+                <li><a href="#projects" class="nav__link" data-magnetic><span data-text="Work">Work</span></a></li>
+                <li><a href="#certifications" class="nav__link" data-magnetic><span data-text="Creds">Creds</span></a></li>
+                <li><a href="#contact" class="nav__link" data-magnetic><span data-text="Connect">Connect</span></a></li>
+            </ul>
+            <button class="nav__toggle" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+        <div class="hero__grid">
+            <div class="hero__content">
+                <div class="hero__badge reveal-up">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="4" fill="#00ff88"/><circle cx="8" cy="8" r="7" stroke="#00ff88" stroke-width="1" opacity="0.4"><animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite"/></circle></svg>
+                    <span>Available for opportunities</span>
+                </div>
+
+                <h1 class="hero__title reveal-up">
+                    <span class="hero__line">I craft</span>
+                    <span class="hero__line hero__line--accent">
+                        <span class="glitch-text" data-text="secure">secure</span>
+                    </span>
+                    <span class="hero__line">& intelligent</span>
+                    <span class="hero__line hero__line--accent">
+                        <span class="glitch-text" data-text="systems">systems</span>
+                    </span>
+                </h1>
+
+                <p class="hero__desc reveal-up">
+                    <span class="hero__tag">SOC Analyst</span>
+                    <span class="hero__tag-sep">×</span>
+                    <span class="hero__tag">ML Engineer</span>
+                    <span class="hero__tag-sep">×</span>
+                    <span class="hero__tag">Threat Hunter</span>
+                </p>
+
+                <p class="hero__sub reveal-up">
+                    Building the bridge between <em>cybersecurity operations</em> and <em>machine learning</em> — 
+                    from monitoring SOC dashboards at CareCloud to engineering ransomware detection models for DARPA research.
+                </p>
+
+                <div class="hero__actions reveal-up">
+                    <a href="#projects" class="btn btn--primary" data-magnetic>
+                        <span class="btn__text">Explore my work</span>
+                        <span class="btn__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                    </a>
+                    <a href="AhtshamkhalidCV.pdf" download class="btn btn--ghost" data-magnetic>
+                        <span class="btn__text">Download CV</span>
+                        <span class="btn__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Terminal Card -->
+            <div class="hero__visual reveal-up">
+                <div class="terminal">
+                    <div class="terminal__bar">
+                        <span class="terminal__dot terminal__dot--red"></span>
+                        <span class="terminal__dot terminal__dot--yellow"></span>
+                        <span class="terminal__dot terminal__dot--green"></span>
+                        <span class="terminal__title">ahtsham@kali:~</span>
+                    </div>
+                    <div class="terminal__body" id="terminalBody">
+                        <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd" id="termLine1"></span></div>
+                        <div class="terminal__line terminal__output" id="termOut1"></div>
+                        <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd" id="termLine2"></span></div>
+                        <div class="terminal__line terminal__output" id="termOut2"></div>
+                        <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd" id="termLine3"></span></div>
+                        <div class="terminal__line terminal__output" id="termOut3"></div>
+                        <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cursor">█</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__social reveal-up">
+            <a href="https://www.linkedin.com/in/ahtsham-khalid-377376268/" target="_blank" aria-label="LinkedIn" data-magnetic>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/ahtshamkhalid" target="_blank" aria-label="GitHub" data-magnetic>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            </a>
+            <a href="mailto:ahtsham.khalid.027@gmail.com" aria-label="Email" data-magnetic>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <div class="hero__social-line"></div>
+        </div>
+
+        <div class="hero__scroll">
+            <div class="hero__scroll-line"></div>
+            <span>scroll</span>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">01</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">Who I Am</span>
+            </div>
+
+            <div class="about__grid">
+                <div class="about__left reveal-up">
+                    <h2 class="section-heading">
+                        Cybersecurity analyst<br>
+                        who <span class="text-gradient">thinks in code</span><br>
+                        &amp; machines.
+                    </h2>
+                </div>
+                <div class="about__right reveal-up">
+                    <p class="about__text">
+                        I'm a <strong>Cybersecurity Analyst</strong> with hands-on SOC experience at CareCloud, 
+                        focused on threat detection, incident response, and security monitoring using 
+                        <strong>SolarWinds SEM</strong> and <strong>CrowdStrike EDR</strong>.
+                    </p>
+                    <p class="about__text">
+                        What sets me apart is my deep integration of <strong>AI and machine learning</strong> 
+                        into security workflows — from building ransomware classifiers with TensorFlow/PyTorch, 
+                        to reverse-engineering firmware binaries for DARPA, to automating threat triage with 
+                        custom Python tools.
+                    </p>
+                    <p class="about__text">
+                        I believe the future of security is <em>autonomous, intelligent, and proactive</em>. 
+                        I'm building toward that future, one detection rule and one ML model at a time.
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats-marquee reveal-up">
+                <div class="stats-marquee__track">
+                    <div class="stat-block">
+                        <span class="stat-block__num" data-count="3">0</span><span class="stat-block__plus">+</span>
+                        <span class="stat-block__label">Roles held</span>
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-block__num" data-count="10">0</span><span class="stat-block__plus">+</span>
+                        <span class="stat-block__label">Projects shipped</span>
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-block__num" data-count="12">0</span><span class="stat-block__plus">+</span>
+                        <span class="stat-block__label">Certifications</span>
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-block__num" data-count="2">0</span>
+                        <span class="stat-block__label">Awards won</span>
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-block__num" data-count="40">0</span><span class="stat-block__plus">+</span>
+                        <span class="stat-block__label">Skills mastered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">02</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">My Arsenal</span>
+            </div>
+
+            <h2 class="section-heading reveal-up">Tools of the <span class="text-gradient">trade</span>.</h2>
+
+            <div class="skills__grid">
+                <div class="skill-card reveal-up" data-tilt>
+                    <div class="skill-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L6 12v12c0 11.1 7.7 21.5 18 24 10.3-2.5 18-12.9 18-24V12L24 4z" stroke="var(--accent-1)" stroke-width="2.5" fill="none"/>
+                            <path d="M16 24l6 6 10-12" stroke="var(--accent-1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">Cybersecurity</h3>
+                    <div class="skill-card__tags">
+                        <span>SIEM</span><span>SolarWinds</span><span>CrowdStrike</span>
+                        <span>Threat Intel</span><span>Incident Response</span><span>Log Analysis</span>
+                        <span>Malware Analysis</span><span>Phishing</span><span>Vulnerability Mgmt</span>
+                        <span>Traffic Analysis</span><span>MITRE ATT&CK</span><span>Teramind</span>
+                    </div>
+                    <div class="skill-card__glow"></div>
+                </div>
+
+                <div class="skill-card reveal-up" data-tilt>
+                    <div class="skill-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="6" stroke="var(--accent-2)" stroke-width="2.5"/>
+                            <circle cx="24" cy="8" r="3" fill="var(--accent-2)"/><circle cx="24" cy="40" r="3" fill="var(--accent-2)"/>
+                            <circle cx="10" cy="16" r="3" fill="var(--accent-2)"/><circle cx="38" cy="16" r="3" fill="var(--accent-2)"/>
+                            <circle cx="10" cy="32" r="3" fill="var(--accent-2)"/><circle cx="38" cy="32" r="3" fill="var(--accent-2)"/>
+                            <line x1="24" y1="11" x2="24" y2="18" stroke="var(--accent-2)" stroke-width="1.5"/>
+                            <line x1="24" y1="30" x2="24" y2="37" stroke="var(--accent-2)" stroke-width="1.5"/>
+                            <line x1="12.5" y1="17.5" x2="19" y2="21" stroke="var(--accent-2)" stroke-width="1.5"/>
+                            <line x1="29" y1="27" x2="35.5" y2="30.5" stroke="var(--accent-2)" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">AI &amp; Machine Learning</h3>
+                    <div class="skill-card__tags">
+                        <span>Python</span><span>TensorFlow</span><span>PyTorch</span>
+                        <span>Deep Learning</span><span>XAI</span><span>AI Security</span>
+                        <span>Data Analysis</span><span>Feature Eng.</span><span>NLP</span>
+                    </div>
+                    <div class="skill-card__glow"></div>
+                </div>
+
+                <div class="skill-card reveal-up" data-tilt>
+                    <div class="skill-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <polyline points="16,14 6,24 16,34" stroke="var(--accent-3)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="32,14 42,24 32,34" stroke="var(--accent-3)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="28" y1="10" x2="20" y2="38" stroke="var(--accent-3)" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">Dev &amp; Automation</h3>
+                    <div class="skill-card__tags">
+                        <span>Python</span><span>PowerShell</span><span>Bash</span>
+                        <span>Automation</span><span>Static Analysis</span>
+                        <span>Reverse Engineering</span><span>Binary Analysis</span>
+                    </div>
+                    <div class="skill-card__glow"></div>
+                </div>
+
+                <div class="skill-card reveal-up" data-tilt>
+                    <div class="skill-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="13" height="13" rx="3" stroke="var(--accent-4)" stroke-width="2.5"/>
+                            <rect x="27" y="8" width="13" height="13" rx="3" stroke="var(--accent-4)" stroke-width="2.5"/>
+                            <rect x="8" y="27" width="13" height="13" rx="3" stroke="var(--accent-4)" stroke-width="2.5"/>
+                            <rect x="27" y="27" width="13" height="13" rx="3" stroke="var(--accent-4)" stroke-width="2.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card__title">Tools &amp; Platforms</h3>
+                    <div class="skill-card__tags">
+                        <span>Git</span><span>Linux</span><span>Windows</span>
+                        <span>Wireshark</span><span>OPSWAT</span><span>Qualys</span>
+                        <span>Firmware Tools</span><span>Docker</span>
+                    </div>
+                    <div class="skill-card__glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">03</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">Career Path</span>
+            </div>
+
+            <h2 class="section-heading reveal-up">The <span class="text-gradient">journey</span> so far.</h2>
+
+            <div class="exp__timeline">
+                <div class="exp__card reveal-up">
+                    <div class="exp__card-accent"></div>
+                    <div class="exp__card-inner">
+                        <div class="exp__header">
+                            <div>
+                                <span class="exp__date">Jan 2025 — Present</span>
+                                <h3 class="exp__role">Junior SOC Analyst</h3>
+                                <h4 class="exp__company">CareCloud, Bagh</h4>
+                            </div>
+                            <div class="exp__icon">
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                    <circle cx="20" cy="20" r="18" stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="4 3"/>
+                                    <path d="M20 10v10l7 4" stroke="var(--accent-1)" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="exp__list">
+                            <li>Monitored &amp; responded to security incidents using <strong>SolarWinds SEM</strong> and <strong>CrowdStrike EDR</strong></li>
+                            <li>Investigated phishing emails — conducted threat hunting &amp; intelligence reporting</li>
+                            <li>Ran awareness training, phishing campaigns, insider threat detection via <strong>Teramind</strong></li>
+                        </ul>
+                        <div class="exp__tags"><span>SolarWinds</span><span>CrowdStrike</span><span>Teramind</span><span>Threat Intel</span></div>
+                    </div>
+                </div>
+
+                <div class="exp__card reveal-up">
+                    <div class="exp__card-accent"></div>
+                    <div class="exp__card-inner">
+                        <div class="exp__header">
+                            <div>
+                                <span class="exp__date">Jul 2024 — Dec 2024</span>
+                                <h3 class="exp__role">Research Assistant</h3>
+                                <h4 class="exp__company">DARPA-US</h4>
+                            </div>
+                            <div class="exp__icon">
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                    <circle cx="20" cy="20" r="18" stroke="var(--accent-2)" stroke-width="2" stroke-dasharray="4 3"/>
+                                    <path d="M14 28l4-8 4 4 4-12" stroke="var(--accent-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="exp__list">
+                            <li>Built ML tool to detect hardware peripherals (GPS/audio) by analyzing <strong>firmware binaries</strong></li>
+                            <li>Reverse-engineered ELF files — extracted features (math ops, CFGs, MMIO) for classification</li>
+                            <li>Automated static analysis to identify device interactions &amp; vulnerabilities</li>
+                        </ul>
+                        <div class="exp__tags"><span>Machine Learning</span><span>Reverse Engineering</span><span>Firmware</span><span>Python</span></div>
+                    </div>
+                </div>
+
+                <div class="exp__card reveal-up">
+                    <div class="exp__card-accent"></div>
+                    <div class="exp__card-inner">
+                        <div class="exp__header">
+                            <div>
+                                <span class="exp__date">Jul 2024 — Aug 2024</span>
+                                <h3 class="exp__role">AI Engineer — Intern</h3>
+                                <h4 class="exp__company">FCAI, Air University</h4>
+                            </div>
+                            <div class="exp__icon">
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                    <circle cx="20" cy="20" r="18" stroke="var(--accent-3)" stroke-width="2" stroke-dasharray="4 3"/>
+                                    <circle cx="20" cy="20" r="5" stroke="var(--accent-3)" stroke-width="2"/>
+                                    <circle cx="20" cy="20" r="10" stroke="var(--accent-3)" stroke-width="1" opacity="0.4"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="exp__list">
+                            <li>Developed ML models for <strong>ransomware detection</strong> through encrypted traffic analysis</li>
+                            <li>Optimized algorithms by preprocessing large-scale network datasets with <strong>TensorFlow/PyTorch</strong></li>
+                            <li>Built &amp; tested detection prototypes — documented and presented technical findings</li>
+                        </ul>
+                        <div class="exp__tags"><span>TensorFlow</span><span>PyTorch</span><span>Python</span><span>Ransomware</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">04</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">Featured Work</span>
+            </div>
+
+            <h2 class="section-heading reveal-up">Things I've <span class="text-gradient">built</span>.</h2>
+
+            <div class="projects__list">
+                <article class="project reveal-up">
+                    <div class="project__visual">
+                        <div class="project__mockup">
+                            <div class="project__screen">
+                                <div class="project__screen-bar"><span></span><span></span><span></span></div>
+                                <div class="project__screen-content">
+                                    <div class="mock-line mock-line--w80"></div>
+                                    <div class="mock-line mock-line--w60"></div>
+                                    <div class="mock-grid">
+                                        <div class="mock-chart"><div class="mock-bar" style="height:60%"></div><div class="mock-bar" style="height:85%"></div><div class="mock-bar" style="height:45%"></div><div class="mock-bar" style="height:95%"></div><div class="mock-bar" style="height:70%"></div></div>
+                                    </div>
+                                    <div class="mock-line mock-line--w40"></div>
+                                    <div class="mock-line mock-line--w70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project__info">
+                        <span class="project__num">01</span>
+                        <h3 class="project__title">Threat Analysis Tool for SIEM Logs</h3>
+                        <p class="project__desc">Custom tool that ingests SIEM log files to automatically detect threats, identify malicious IPs with geolocation, assess attack severity, and generate a ranked list of top 10 suspicious IPs. Enhanced SOC efficiency through automated threat triage.</p>
+                        <div class="project__tags"><span>Python</span><span>SIEM</span><span>Threat Intel</span><span>GeoIP</span><span>Automation</span></div>
+                    </div>
+                </article>
+
+                <article class="project project--reverse reveal-up">
+                    <div class="project__visual">
+                        <div class="project__mockup">
+                            <div class="project__screen">
+                                <div class="project__screen-bar"><span></span><span></span><span></span></div>
+                                <div class="project__screen-content project__screen-content--code">
+                                    <div class="mock-code"><span class="mc-kw">def</span> <span class="mc-fn">analyze_elf</span>(binary):</div>
+                                    <div class="mock-code">&nbsp;&nbsp;blocks = <span class="mc-fn">extract_bb</span>(binary)</div>
+                                    <div class="mock-code">&nbsp;&nbsp;chains = <span class="mc-fn">get_access_chains</span>(blocks)</div>
+                                    <div class="mock-code">&nbsp;&nbsp;<span class="mc-kw">return</span> <span class="mc-fn">predict_protocol</span>(chains)</div>
+                                    <div class="mock-code"></div>
+                                    <div class="mock-code"><span class="mc-cm"># MMIO range detection</span></div>
+                                    <div class="mock-code">mmio = <span class="mc-fn">scan_mimo_range</span>(firmware)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project__info">
+                        <span class="project__num">02</span>
+                        <h3 class="project__title">Proto Reveal Tool</h3>
+                        <p class="project__desc">Analyzes firmware binaries to extract basic block addresses, access chains, and protocol predictions in MIMO range. Uses static analysis to reverse-engineer hardware communication patterns and detect vulnerabilities.</p>
+                        <div class="project__tags"><span>Reverse Eng.</span><span>Firmware</span><span>Static Analysis</span><span>Python</span><span>Vuln Detection</span></div>
+                    </div>
+                </article>
+
+                <article class="project reveal-up">
+                    <div class="project__visual">
+                        <div class="project__mockup">
+                            <div class="project__screen">
+                                <div class="project__screen-bar"><span></span><span></span><span></span></div>
+                                <div class="project__screen-content">
+                                    <div class="mock-line mock-line--w50"></div>
+                                    <div class="mock-neural">
+                                        <div class="nn-col"><div class="nn-node"></div><div class="nn-node"></div><div class="nn-node"></div></div>
+                                        <div class="nn-col"><div class="nn-node"></div><div class="nn-node"></div><div class="nn-node"></div><div class="nn-node"></div></div>
+                                        <div class="nn-col"><div class="nn-node nn-node--danger"></div><div class="nn-node nn-node--safe"></div></div>
+                                    </div>
+                                    <div class="mock-result"><span class="mock-result__label">RANSOMWARE</span><span class="mock-result__conf">97.8%</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project__info">
+                        <span class="project__num">03</span>
+                        <h3 class="project__title">Ransomware Detection Tool</h3>
+                        <p class="project__desc">Python-based tool to detect &amp; classify ransomware (Locky, CryptoLocker) by analyzing JSON-extracted features from binaries. Integrated Explainable AI (XAI) for interpretable predictions and adaptive learning.</p>
+                        <div class="project__tags"><span>ML</span><span>TensorFlow</span><span>PyTorch</span><span>XAI</span><span>Ransomware</span></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section id="certifications" class="certs">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">05</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">Credentials</span>
+            </div>
+            <h2 class="section-heading reveal-up">Validated <span class="text-gradient">expertise</span>.</h2>
+            <div class="certs__grid">
+                <div class="certs__col reveal-up">
+                    <h3 class="certs__subtitle">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-1)" stroke-width="2"><path d="M12 15l-2 5 2-1.5L14 20l-2-5z"/><circle cx="12" cy="10" r="6"/></svg>
+                        Certifications
+                    </h3>
+                    <ul class="certs__list">
+                        <li class="certs__item"><span class="certs__dot"></span>ISC2 AI Security — Securiti</li>
+                        <li class="certs__item"><span class="certs__dot"></span>Phishing Expert — LetsDefend</li>
+                        <li class="certs__item"><span class="certs__dot"></span>AI Governance — Securiti</li>
+                        <li class="certs__item"><span class="certs__dot"></span>PrivacyOps — Securiti</li>
+                        <li class="certs__item"><span class="certs__dot"></span>SOC Member — LetsDefend</li>
+                        <li class="certs__item"><span class="certs__dot"></span>EDR — QualySec</li>
+                        <li class="certs__item"><span class="certs__dot"></span>NIST 800-53 &amp; MITRE ATT&CK — AttackIQ</li>
+                        <li class="certs__item"><span class="certs__dot"></span>Intro to CIP — OPSWAT Academy</li>
+                        <li class="certs__item"><span class="certs__dot"></span>PCI Compliance — Qualys</li>
+                    </ul>
+                </div>
+                <div class="certs__col reveal-up">
+                    <h3 class="certs__subtitle">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+                        Awards
+                    </h3>
+                    <div class="certs__award">
+                        <div class="certs__award-badge"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-4)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg></div>
+                        <div><strong>Regional Finalist</strong><p>Ignite Digital Pakistan Hackathon (2023)</p></div>
+                    </div>
+                    <div class="certs__award">
+                        <div class="certs__award-badge"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-4)" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M9 14l-3 8 6-3 6 3-3-8"/></svg></div>
+                        <div><strong>Appreciation Certificate</strong><p>Air University AUCSS (Feb 2023)</p></div>
+                    </div>
+                    <h3 class="certs__subtitle" style="margin-top:2.5rem;">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-3)" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        Education
+                    </h3>
+                    <div class="certs__edu"><h4>BS Cyber Security</h4><p>Air University, Islamabad</p><span class="certs__edu-year">2021 — 2025</span></div>
+                    <div class="certs__edu"><h4>Intermediate (ICS)</h4><p>APS Askri-14 Rawalpindi</p><span class="certs__edu-year">2019 — 2021</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="section-label__num">06</span>
+                <span class="section-label__line"></span>
+                <span class="section-label__text">Let's Talk</span>
+            </div>
+            <div class="contact__hero reveal-up">
+                <h2 class="contact__heading">Got a project?<br>Let's make it <span class="text-gradient">happen</span>.</h2>
+                <p class="contact__sub">Whether it's a security challenge, an ML problem, or just a conversation — I'm always open to connecting.</p>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info reveal-up">
+                    <a href="mailto:ahtsham.khalid.027@gmail.com" class="contact__card" data-magnetic>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <div><span class="contact__card-label">Email</span><span class="contact__card-value">ahtsham.khalid.027@gmail.com</span></div>
+                    </a>
+                    <a href="tel:+923558366306" class="contact__card" data-magnetic>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.81.36 1.6.7 2.33a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.74.34 1.52.57 2.33.7A2 2 0 0122 16.92z"/></svg>
+                        <div><span class="contact__card-label">Phone</span><span class="contact__card-value">+92 355 8366306</span></div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ahtsham-khalid-377376268/" target="_blank" class="contact__card" data-magnetic>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        <div><span class="contact__card-label">LinkedIn</span><span class="contact__card-value">Connect with me</span></div>
+                    </a>
+                    <a href="https://github.com/ahtshamkhalid" target="_blank" class="contact__card" data-magnetic>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                        <div><span class="contact__card-label">GitHub</span><span class="contact__card-value">View repos</span></div>
+                    </a>
+                    <div class="contact__card contact__card--loc">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <div><span class="contact__card-label">Location</span><span class="contact__card-value">Rawalpindi, Pakistan</span></div>
+                    </div>
+                </div>
+                <div class="contact__form-wrap reveal-up">
+                    <form class="contact__form" id="contactForm">
+                        <div class="form-field"><input type="text" id="name" name="name" required placeholder=" "><label for="name">Your name</label><div class="form-field__line"></div></div>
+                        <div class="form-field"><input type="email" id="email" name="email" required placeholder=" "><label for="email">Email address</label><div class="form-field__line"></div></div>
+                        <div class="form-field"><textarea id="message" name="message" rows="4" required placeholder=" "></textarea><label for="message">Your message</label><div class="form-field__line"></div></div>
+                        <button type="submit" class="btn btn--primary btn--full" data-magnetic>
+                            <span class="btn__text">Send message</span>
+                            <span class="btn__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__left"><span class="footer__logo">AK</span><p>Securing systems. Engineering intelligence.</p></div>
+                <div class="footer__links">
+                    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Arsenal</a>
+                    <a href="#experience">Journey</a><a href="#projects">Work</a><a href="#contact">Connect</a>
+                    <a href="AhtshamkhalidCV.pdf" download>Resume</a>
+                </div>
+                <div class="footer__social">
+                    <a href="https://www.linkedin.com/in/ahtsham-khalid-377376268/" target="_blank" aria-label="LinkedIn" data-magnetic><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                    <a href="https://github.com/ahtshamkhalid" target="_blank" aria-label="GitHub" data-magnetic><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+                    <a href="mailto:ahtsham.khalid.027@gmail.com" aria-label="Email" data-magnetic><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+                </div>
+            </div>
+            <div class="footer__bottom"><p>&copy; 2026 Ahtsham Khalid. Designed &amp; built by hand.</p></div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btt" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

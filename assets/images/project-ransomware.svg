@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066cc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0a0e27"/>
+  
+  <!-- ML Dashboard -->
+  <rect x="50" y="50" width="700" height="500" fill="#1a1f3a" rx="10"/>
+  
+  <!-- Header -->
+  <rect x="60" y="60" width="680" height="50" fill="#0a0e27" rx="5"/>
+  <text x="90" y="92" font-family="Arial" font-size="22" fill="#00d4ff" font-weight="bold">Ransomware Detection ML System</text>
+  
+  <!-- Classification panel -->
+  <rect x="70" y="130" width="320" height="200" fill="#0a0e27" rx="5"/>
+  <text x="85" y="155" font-family="Arial" font-size="16" fill="#00d4ff">Classification Results</text>
+  
+  <rect x="85" y="175" width="280" height="40" fill="url(#grad4)" opacity="0.2" rx="5"/>
+  <text x="100" y="200" font-family="monospace" font-size="14" fill="#ff6b35" font-weight="bold">⚠ RANSOMWARE DETECTED</text>
+  
+  <text x="85" y="235" font-family="Arial" font-size="13" fill="#b8c5d6">Type: CryptoLocker</text>
+  <text x="85" y="255" font-family="Arial" font-size="13" fill="#b8c5d6">Confidence: 97.8%</text>
+  <text x="85" y="275" font-family="Arial" font-size="13" fill="#b8c5d6">Threat Level: Critical</text>
+  <rect x="85" y="285" width="250" height="8" fill="#1a1f3a" rx="4"/>
+  <rect x="85" y="285" width="245" height="8" fill="#ff6b35" rx="4"/>
+  
+  <!-- Feature importance -->
+  <rect x="410" y="130" width="320" height="200" fill="#0a0e27" rx="5"/>
+  <text x="425" y="155" font-family="Arial" font-size="16" fill="#00d4ff">XAI - Feature Importance</text>
+  
+  <text x="425" y="185" font-family="Arial" font-size="12" fill="#8892a6">File Encryption Pattern</text>
+  <rect x="425" y="190" width="240" height="12" fill="url(#grad4)" opacity="0.3" rx="3"/>
+  <rect x="425" y="190" width="240" height="12" fill="url(#grad4)" rx="3"/>
+  
+  <text x="425" y="215" font-family="Arial" font-size="12" fill="#8892a6">System Call Behavior</text>
+  <rect x="425" y="220" width="200" height="12" fill="url(#grad4)" opacity="0.3" rx="3"/>
+  <rect x="425" y="220" width="200" height="12" fill="url(#grad4)" rx="3"/>
+  
+  <text x="425" y="245" font-family="Arial" font-size="12" fill="#8892a6">Registry Modifications</text>
+  <rect x="425" y="250" width="170" height="12" fill="url(#grad4)" opacity="0.3" rx="3"/>
+  <rect x="425" y="250" width="170" height="12" fill="url(#grad4)" rx="3"/>
+  
+  <text x="425" y="275" font-family="Arial" font-size="12" fill="#8892a6">Network Traffic</text>
+  <rect x="425" y="280" width="150" height="12" fill="url(#grad4)" opacity="0.3" rx="3"/>
+  <rect x="425" y="280" width="150" height="12" fill="url(#grad4)" rx="3"/>
+  
+  <!-- Model performance -->
+  <rect x="70" y="350" width="320" height="140" fill="#0a0e27" rx="5"/>
+  <text x="85" y="375" font-family="Arial" font-size="16" fill="#00d4ff">Model Performance</text>
+  
+  <text x="85" y="405" font-family="Arial" font-size="13" fill="#b8c5d6">Accuracy: 98.5%</text>
+  <text x="85" y="425" font-family="Arial" font-size="13" fill="#b8c5d6">Precision: 97.2%</text>
+  <text x="85" y="445" font-family="Arial" font-size="13" fill="#b8c5d6">Recall: 96.8%</text>
+  <text x="85" y="465" font-family="Arial" font-size="13" fill="#b8c5d6">F1-Score: 97.0%</text>
+  
+  <!-- Neural network visualization -->
+  <rect x="410" y="350" width="320" height="140" fill="#0a0e27" rx="5"/>
+  <text x="425" y="375" font-family="Arial" font-size="16" fill="#00d4ff">Neural Network</text>
+  
+  <!-- Input layer -->
+  <circle cx="450" cy="415" r="8" fill="url(#grad4)"/>
+  <circle cx="450" cy="440" r="8" fill="url(#grad4)"/>
+  <circle cx="450" cy="465" r="8" fill="url(#grad4)"/>
+  
+  <!-- Hidden layer -->
+  <circle cx="540" cy="405" r="8" fill="url(#grad4)"/>
+  <circle cx="540" cy="430" r="8" fill="url(#grad4)"/>
+  <circle cx="540" cy="455" r="8" fill="url(#grad4)"/>
+  <circle cx="540" cy="480" r="8" fill="url(#grad4)"/>
+  
+  <!-- Output layer -->
+  <circle cx="630" cy="430" r="8" fill="#ff6b35"/>
+  <circle cx="630" cy="455" r="8" fill="#00c896"/>
+  
+  <!-- Connections -->
+  <line x1="458" y1="415" x2="532" y2="405" stroke="url(#grad4)" stroke-width="1" opacity="0.3"/>
+  <line x1="458" y1="415" x2="532" y2="430" stroke="url(#grad4)" stroke-width="1" opacity="0.3"/>
+  <line x1="548" y1="405" x2="622" y2="430" stroke="url(#grad4)" stroke-width="1" opacity="0.3"/>
+  <line x1="548" y1="430" x2="622" y2="455" stroke="url(#grad4)" stroke-width="1" opacity="0.3"/>
+  
+  <text x="650" y="435" font-family="Arial" font-size="10" fill="#ff6b35">Malware</text>
+  <text x="650" y="460" font-family="Arial" font-size="10" fill="#00c896">Benign</text>
+</svg>

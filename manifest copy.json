@@ -1,0 +1,18 @@
+{
+  "name": "Ahtsham Khalid - Cybersecurity Portfolio",
+  "short_name": "AK Portfolio",
+  "description": "Cybersecurity Analyst & AI/ML Engineer portfolio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00e5a0",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/profile-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
